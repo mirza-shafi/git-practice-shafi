@@ -20,4 +20,5 @@ docs/
 
 - Addition
 - Subtraction
+- Multiplication
 
